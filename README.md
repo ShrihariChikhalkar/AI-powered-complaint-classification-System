@@ -279,3 +279,32 @@ docs/                       ARCHITECTURE.md, API.md, EVALUATION.md, MODEL_COMPAR
   damaged goods, and per-customer history are natural extensions.
 - **Production hardening.** Postgres instead of SQLite, authentication beyond an API key, async workers for very large
   batches, and drift monitoring on review rate and confidence.
+
+---
+
+## 10. Screenshots
+
+### Classify — Multi-issue complaint
+![Multi-issue classification](docs/images/01-classify-multi-issue.png)
+
+### Classify — Critical priority escalation & entity extraction
+![Critical priority classification](docs/images/02-classify-critical.png)
+
+### Classify — Vague input
+![Vague complaint classification](docs/images/03-classify-vague.png)
+
+### Classify — Low-confidence manual review routing
+![Manual review routing](docs/images/04-classify-manual-review.png)
+
+### Batch classification (CSV / multi-line upload)
+![Batch upload](docs/images/05-batch-upload.png)
+![Batch results](docs/images/06-batch-results.jpg)
+
+### Manual review queue (active learning feedback)
+![Manual review queue](docs/images/07-review-queue.png)
+
+### Analytics dashboard
+![Analytics dashboard](docs/images/08-analytics.png)
+
+### Configurable categories
+![Categories editor](docs/images/09-categories.jpg)
