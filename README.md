@@ -284,6 +284,18 @@ docs/                       ARCHITECTURE.md, API.md, EVALUATION.md, MODEL_COMPAR
 
 ## 10. Screenshots
 
+### Dashboard home
+![Dashboard home](docs/images/10-dashboard-home.png)
+
+### Classify — English, Hindi, Marathi & Code-mixed examples
+![English classification](docs/images/11-classify-english.png)
+![Hindi classification](docs/images/12-classify-hindi.png)
+![Marathi classification](docs/images/13-classify-marathi.png)
+![Payment classification](docs/images/14-classify-payment.png)
+![Marathi+English classification](docs/images/15-classify-marathi-english.png)
+![Hinglish classification](docs/images/16-classify-hinglish.png)
+![Typos classification](docs/images/17-classify-typos.png)
+
 ### Classify — Multi-issue complaint
 ![Multi-issue classification](docs/images/01-classify-multi-issue.png)
 
