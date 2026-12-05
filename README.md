@@ -320,3 +320,7 @@ docs/                       ARCHITECTURE.md, API.md, EVALUATION.md, MODEL_COMPAR
 
 ### Configurable categories
 ![Categories editor](docs/images/09-categories.jpg)
+
+### API Docs (Swagger UI)
+![API Docs - Classification, Complaints, Review](docs/images/18-api-docs-1.png)
+![API Docs - Categories, Model, Analytics, Health](docs/images/19-api-docs-2.png)
